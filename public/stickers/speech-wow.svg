@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <rect x="48" y="48" width="416" height="320" rx="40" fill="#ffffff" stroke="#0f172a" stroke-width="16"/>
+  <path d="M170 368 L220 450 L280 368 Z" fill="#ffffff" stroke="#0f172a" stroke-width="16"/>
+  <text x="135" y="235" font-family="Arial" font-size="110" font-weight="900" fill="#0f172a">WOW</text>
+</svg>

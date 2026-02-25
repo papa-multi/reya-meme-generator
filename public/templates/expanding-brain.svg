@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1080" viewBox="0 0 1080 1080">
+  <defs>
+    <linearGradient id="a" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#e9d5ff"/>
+      <stop offset="100%" stop-color="#c4b5fd"/>
+    </linearGradient>
+    <linearGradient id="b" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#dbeafe"/>
+      <stop offset="100%" stop-color="#93c5fd"/>
+    </linearGradient>
+    <linearGradient id="c" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fef9c3"/>
+      <stop offset="100%" stop-color="#facc15"/>
+    </linearGradient>
+    <linearGradient id="d" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#a7f3d0"/>
+      <stop offset="100%" stop-color="#22c55e"/>
+    </linearGradient>
+  </defs>
+  <rect width="1080" height="1080" fill="#0f172a"/>
+  <rect x="80" y="70" width="440" height="220" rx="24" fill="url(#a)"/>
+  <rect x="560" y="70" width="440" height="220" rx="24" fill="url(#b)"/>
+  <rect x="80" y="360" width="440" height="220" rx="24" fill="url(#c)"/>
+  <rect x="560" y="360" width="440" height="220" rx="24" fill="url(#d)"/>
+  <circle cx="300" cy="860" r="120" fill="#f8fafc" opacity="0.9"/>
+  <circle cx="780" cy="860" r="140" fill="#f8fafc" opacity="0.9"/>
+  <text x="140" y="195" font-family="Arial" font-size="44" font-weight="700" fill="#1e1b4b">BASIC IDEA</text>
+  <text x="620" y="195" font-family="Arial" font-size="44" font-weight="700" fill="#1e3a8a">BETTER IDEA</text>
+  <text x="140" y="485" font-family="Arial" font-size="44" font-weight="700" fill="#713f12">ADVANCED IDEA</text>
+  <text x="620" y="485" font-family="Arial" font-size="44" font-weight="700" fill="#052e16">GALAXY BRAIN</text>
+</svg>

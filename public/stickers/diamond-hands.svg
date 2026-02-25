@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <polygon points="256,40 460,190 350,450 162,450 52,190" fill="#bfdbfe" stroke="#1d4ed8" stroke-width="16"/>
+  <polygon points="256,80 390,180 320,380 192,380 122,180" fill="#dbeafe" stroke="#60a5fa" stroke-width="8"/>
+  <text x="110" y="490" font-family="Arial" font-size="64" font-weight="800" fill="#1d4ed8">HODL</text>
+</svg>

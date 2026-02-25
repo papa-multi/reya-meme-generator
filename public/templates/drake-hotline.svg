@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1080" viewBox="0 0 1080 1080">
+  <rect width="1080" height="1080" fill="#f3f4f6"/>
+  <rect x="0" y="0" width="1080" height="520" fill="#fde68a"/>
+  <rect x="0" y="560" width="1080" height="520" fill="#93c5fd"/>
+  <circle cx="210" cy="270" r="145" fill="#f97316"/>
+  <circle cx="210" cy="820" r="145" fill="#0ea5e9"/>
+  <path d="M320 140 H1020 V400 H320 Z" fill="#ffffff" opacity="0.8"/>
+  <path d="M320 690 H1020 V950 H320 Z" fill="#ffffff" opacity="0.8"/>
+  <text x="350" y="280" font-family="Arial" font-size="88" font-weight="700" fill="#9a3412">NOPE</text>
+  <text x="350" y="830" font-family="Arial" font-size="88" font-weight="700" fill="#075985">YES PLEASE</text>
+</svg>
